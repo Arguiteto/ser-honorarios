@@ -1,12 +1,12 @@
 {
- "geradoEm": "2026-11-30T22:45Z",
+ "geradoEm": "2026-12-02T07:05Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 552,
   "folhas": 587,
   "duplicatasDescartadas": 1225,
-  "folhasLidas": 582,
-  "folhasPendentes": 5
+  "folhasLidas": 584,
+  "folhasPendentes": 3
  },
  "loteamentos": {
   "143JARDIMCOLORADO": {
@@ -1840,7 +1840,19 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/01/BARTIRA-V.pdf",
      "upload": "2026-01",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "13 MAIO",
+      "FERNANDO CORREA COSTA",
+      "IRIA LOUREIRO VIANA",
+      "LOUREIRO VIANA",
+      "RUI BARBOSA",
+      "VINTE SEIS AGOSTO"
+     ],
+     "quadras": [
+      "01"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -11102,7 +11114,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-LIMA-BAIRRO-02.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "erro": "Stream has ended unexpectedly"
     }
    ]
   },
@@ -11287,7 +11299,57 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/02/NOVO-AMAZONAS-CONJ-RESID.pdf",
      "upload": "2026-02",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "4A 01",
+      "5A 23",
+      "ARAPIRANGA",
+      "ARLINDO SAMPAIO JORGE",
+      "BIANOR",
+      "BIRITINGA",
+      "CALDEIRAS",
+      "CAPIATA",
+      "CAUE",
+      "COQUEIROS",
+      "CORONEL ANTONINO",
+      "ELIAS BUDIB",
+      "GENTIL VIEIRA MARQUES",
+      "GUANAMBI",
+      "HENRRIQUE SILVA",
+      "IPITANGA",
+      "ITAIBA",
+      "ITAIPAVA",
+      "ITAMBE",
+      "ITAPE",
+      "ITAPEMA",
+      "ITAPIRINGA",
+      "ITAPUA",
+      "JAMIL BASMAGE",
+      "JORGE",
+      "JORGE PEDRO BEDOGLIM",
+      "JUACEMA",
+      "MARACANI",
+      "MIRANDELA",
+      "MIRANGABA",
+      "NAVEGANTES",
+      "NOSSO SENHOR BONFIM",
+      "OTACILIO ALMEIDA",
+      "PANONIA",
+      "PEDRO GUIMARAES",
+      "PELOURINHO",
+      "PORTO NOVO",
+      "QUADRA"
+     ],
+     "quadras": [
+      "12A",
+      "13A",
+      "1A",
+      "2A",
+      "9A",
+      "B1",
+      "HR"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -12246,7 +12308,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2020/12/PARAV%C3%81-LOTEAMENTO-FOLHA-02.pdf",
      "upload": "2020-12",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
