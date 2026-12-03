@@ -114,7 +114,8 @@ def coletar_midias():
             except Exception as e:
                 print(f"[aviso] {site} pág {p}: {e}", file=sys.stderr)
         print(f"{site}: {paginas} páginas", file=sys.stderr)
-    return [{"titulo": (i.get("title") or {}).get("rendered", ""), "url": i.get("source_url", "")} for i in itens]
+    return [{"titulo": (i.get("title") or {}).get("rendered", ""), "url": i.get("source_url", ""),
+             "id": i.get("id") or 0, "data": i.get("date") or ""} for i in itens]
 
 
 def eh_prancha(titulo, url):
@@ -176,7 +177,7 @@ def agrupar(midias):
             continue
         fo, de = num_folha(t, u)
         lots.setdefault(k, {"nome": nome_limpo(t), "folhas": {}})
-        lots[k]["folhas"].setdefault(fo, []).append({"folha": fo, "de": de, "url": u, "upload": ano_upload(u)})
+        lots[k]["folhas"].setdefault(fo, []).append({"folha": fo, "de": de, "url": u, "upload": ano_upload(u), "_id": m.get("id", 0), "_data": m.get("data", "")})
     chaves = sorted(lots, key=len, reverse=True)
     for m in coladas:
         c = chave_colada(m["titulo"])
@@ -184,7 +185,7 @@ def agrupar(midias):
         if not k:
             continue
         fo, de = num_folha(m["titulo"], m["url"])
-        lots[k]["folhas"].setdefault(fo, []).append({"folha": fo, "de": de, "url": m["url"], "upload": ano_upload(m["url"])})
+        lots[k]["folhas"].setdefault(fo, []).append({"folha": fo, "de": de, "url": m["url"], "upload": ano_upload(m["url"]), "_id": m.get("id", 0), "_data": m.get("data", "")})
     return lots
 
 
@@ -193,10 +194,14 @@ def montar_saida(lots):
     for k, l in sorted(lots.items()):
         folhas = []
         for fo, versoes in sorted(l["folhas"].items()):
-            # mais recente primeiro; entre uploads do mesmo mês, prefere a URL sem sufixo -1/-2
-            versoes.sort(key=lambda v: (v.get("upload", ""), not re.search(r"-\d\.pdf$", v["url"])), reverse=True)
+            # mais recente primeiro: data de envio no WordPress e id da mídia (maior = mais novo).
+            # O sufixo -2, -3 é reenvio do mesmo arquivo, portanto versão MAIS NOVA, nunca a descartar.
+            def suf(v):
+                mm = re.search(r"-(\d+)\.pdf$", v["url"], re.I)
+                return int(mm.group(1)) if mm else 0
+            versoes.sort(key=lambda v: (v.get("_data", ""), v.get("_id", 0), v.get("upload", ""), suf(v)), reverse=True)
             dup += len(versoes) - 1
-            melhor = dict(versoes[0])
+            melhor = {a: b for a, b in versoes[0].items() if not a.startswith("_")}
             melhor["versoes"] = len(versoes)
             folhas.append(melhor)
         saida[k] = {"nome": l["nome"], "folhas": folhas}
