@@ -1,12 +1,12 @@
 {
- "geradoEm": "2026-12-03T11:45Z",
+ "geradoEm": "2026-12-03T20:50Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 552,
   "folhas": 587,
   "duplicatasDescartadas": 1225,
-  "folhasLidas": 584,
-  "folhasPendentes": 3
+  "folhasLidas": 559,
+  "folhasPendentes": 28
  },
  "loteamentos": {
   "143JARDIMCOLORADO": {
@@ -260,11 +260,49 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AERO-RANCHO-NUC.-HABIT-1_02.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AERO-RANCHO-NUC.-HABIT-1_02-1.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [],
-     "quadras": [],
+     "ruas": [
+      "ADELINA CARLANA",
+      "ALVARO COTRIN",
+      "ANTONIO ALBUQUERQUE",
+      "ANTONIO PLAZA",
+      "ANTONY TUDOR",
+      "ARMANDO DEDINI",
+      "ARQUITETO ALVARO MANCINI",
+      "ARQUITETO VILANOVA ARTIGAS",
+      "BERENTI FRIELE",
+      "CAMILLE CHAMODON",
+      "CARLOS DRUMMOND ANDRADE",
+      "CLEUZA HELENA YRIGARAI",
+      "DABLE CURY NIMER",
+      "DARCY JOSE SILVA",
+      "ERMANDINA OTANO ROSA",
+      "GENEROSO ALBUQUERQUE",
+      "GUNTER HANS",
+      "HENRY LABOUISSE",
+      "IVETE VARGAS",
+      "IZIDRO PEREIRA ROSA",
+      "JACKIE GLEASON",
+      "LEONCIO D SOUZA BRITO",
+      "LUIS REGIS PACHECO PEREIRA",
+      "MARCO AURELIO BEIER",
+      "MARGARIDA FERREIRA SOUZA",
+      "MOYSES VELTNAN",
+      "NEIDE MOCARZEL BLOTA",
+      "PEDRO CORREA SILVA",
+      "PEDRO MENDES FONTOURA",
+      "PETRONILHO ROSA PIRES",
+      "RACHEL QUEIROZ",
+      "ROBERT PRESTON",
+      "SILVIA MIRANDA DESPETT",
+      "VEREADOR THIRSON ALMEIDA",
+      "VICTOR JUNQUEIRA"
+     ],
+     "quadras": [
+      "1113"
+     ],
      "atualizada": "",
      "temTexto": true
     },
@@ -324,37 +362,11 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/aero-rancho-2-1629479652.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AERO-RANCHO-2.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [
-      "AERO",
-      "ANHEMBI",
-      "AREIA",
-      "AURORA",
-      "CAJAMAR",
-      "COSTA",
-      "DAMIANOPOLISRUA",
-      "DONA MARIA BEZERRA",
-      "FILIPINAS",
-      "GRACILIANO",
-      "GUAXUPE",
-      "HIPOPOTAMOS",
-      "IEMANJA",
-      "IVAIPORA",
-      "MANOEL",
-      "MIGUEL",
-      "NOVA",
-      "PINDOBACU",
-      "POCOS",
-      "PONTA PEDRAS",
-      "RACHEL QUEIROZ",
-      "SANTA",
-      "TAUMATURGO"
-     ],
+     "ruas": [],
      "quadras": [
-      "132",
-      "86",
       "89A",
       "R"
      ],
@@ -441,16 +453,14 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/aerorancho4-prefcg-1659967297.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AERO-RANCHO-4.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
-      "21 A",
       "ARIQUEMES",
       "ARQUIMEDES",
       "CABEDELO",
       "DESM",
-      "GRACA ARANHA",
       "PIANO",
       "R 217"
      ],
@@ -461,7 +471,6 @@
       "183",
       "217",
       "219",
-      "234",
       "3"
      ],
      "atualizada": "",
@@ -708,13 +717,13 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ALTA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ALTA-V-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [],
      "quadras": [],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -776,13 +785,31 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ALTO-SUMARE_V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ALTO-SUMARE_V-4.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "ruas": [],
-     "quadras": [],
+     "ruas": [
+      "BRUNINI",
+      "JUMAS",
+      "JUPTER",
+      "LANDRI",
+      "MARICELI SOUZA BARBOSA",
+      "MARTE",
+      "MATAO",
+      "MERCURIO",
+      "NETUNO",
+      "ONOFRE LUIZ CARVALHO",
+      "SANTOS",
+      "TAMANDARE",
+      "URANO",
+      "VENUS"
+     ],
+     "quadras": [
+      "07",
+      "7"
+     ],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -877,10 +904,23 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AMARAL-CONJ.-RES.-SGT.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AMARAL-CONJ.-RES.-SGT-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "ANDRADE BARROS",
+      "ANDRE BARROS",
+      "ANDRE BARROSRUA DOM PEDRITO",
+      "APIA",
+      "BORGES MEDEIROS",
+      "CANELA",
+      "DOM PEDRITO",
+      "FABIO ZAHRAN",
+      "FARROUPILHA",
+      "MAIR VIEIRA ANDRADE",
+      "ROSA CRUZ",
+      "SAO GERALDO"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -1276,13 +1316,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/APRAZIVEL-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/APRAZIVEL-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -1292,7 +1329,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AQUARIUS-I.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AQUARIUS-I-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
@@ -1333,7 +1370,7 @@
      "quadras": [
       "R"
      ],
-     "atualizada": "22/02/2022",
+     "atualizada": "01/11/2023",
      "temTexto": true
     }
    ]
@@ -1451,7 +1488,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ATLANTICO-JD.-PQ.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ATLANTICO-JD.-PQ-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
@@ -1486,6 +1523,7 @@
       "INVERNADA",
       "IPIXUNA",
       "ITANHANDU",
+      "ITANHANDURUA ITANHANDU",
       "ITAPIUNA",
       "ITATIBA",
       "ITAUNA",
@@ -1590,7 +1628,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AUTONOMISTA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AUTONOMISTA-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
@@ -1624,36 +1662,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AUXILIADORA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AUXILIADORA-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ADOLFO FRANCISCO CARLOS",
-      "ARI COELHO OLIVEIRA NETO",
-      "ASSUNCAO",
-      "BERNARDINA COUTINHO",
-      "DJALMA COELHO",
-      "DON DUARTE COSTA",
-      "ELIAS MARTINS",
-      "GABRIEL DEL PINO",
-      "JOAQUIM DINIZ",
-      "JOSE LUIZ CARNEIRO CAMARGO",
-      "LAURO ARRUDA MENDES FILHO",
-      "LAZARA DELFINO",
-      "LUIZ ALVES",
-      "LUIZ CHARBEL",
-      "LUIZ COUTINHO ALENCAR",
-      "MARIA AUXILIADORA DINIZ LABURU",
-      "RENATO VINHOLES FERREIRA",
-      "RIO BONITO",
-      "RITA VIEIRA ANDRADE",
-      "TOROS PUXIAN"
-     ],
-     "quadras": [
-      "18"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -1787,7 +1799,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BARRA-DA-TIJUCA-II-RES.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BARRA-DA-TIJUCA-II-RES-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -2028,16 +2040,16 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELA-VISTA-V-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELA-VISTA-V-JD-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
      "ruas": [
-      "ALFREDO ZAMLUTTI",
       "ANTONIO VIEIRA",
       "CAETANO ROSA",
       "CATUMBI",
       "CONCHAS",
       "DOMINGOS MARQUES",
+      "DONA JOANA",
       "EDUARDO ELIAS ZAHRAN",
       "JOSE CAETANO",
       "JOSE MARIANO",
@@ -2060,23 +2072,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELLINATE-PQ.-RES.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELLINATE-PQ.-RES-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "ruas": [
-      "DONA FRANCISCA TORRACA BELLINATE",
-      "IVOLANDIA",
-      "JOSE BARBOSA RODRIGUES",
-      "JULIO CASTILHO",
-      "MORRO PILAR",
-      "PINDARE MIRIM",
-      "WANDERLEY PAVAO"
-     ],
-     "quadras": [
-      "1"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -2155,7 +2154,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BERNADO-GOLDMAN.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BERNADO-GOLDMAN-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
@@ -2374,17 +2373,16 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/botafogo-res-1645637852.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/botafogojardim-prefcg-1668603574.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
       "ANA LUIZA SOUZA",
-      "CASCAIS",
-      "GONCALVES",
-      "JOANA D ARC",
-      "JOSE TEODORO ANDRADE",
-      "SAGRES",
-      "TEODORO AURELIO OLIVEIRA"
+      "CENTRO",
+      "ELVIS PRESLEY",
+      "GOIATUBA",
+      "LUIS PEREIRA",
+      "PARAUNA"
      ],
      "quadras": [],
      "atualizada": "",
@@ -2481,20 +2479,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BRASIL-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BRASIL-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "13 JUNHO",
-      "25 DEZEMBRO",
-      "AMAZONAS",
-      "ARTHUR JORGE",
-      "BRASIL",
-      "EDUARDO SANTOS PEREIRA",
-      "JOSE ANTONIO",
-      "PERNAMBUCO",
-      "SAO PAULO"
-     ],
+     "ruas": [],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -2833,7 +2821,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CANGURU-JD.02.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CANGURU-JD.02-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
@@ -2919,26 +2907,24 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARANDA-BOSQUE-III.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARANDA-BOSQUE-III-3.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
-      "ACROPOLE",
-      "ALBERTO BAQUIT JR",
+      "17 LEV",
+      "ALBERTO",
       "ALFREDO",
       "ARACRUZ",
       "HIROSHIMA",
-      "JO SE",
-      "JO SE DANILO",
+      "JOSE DANILO PESSOA NAVARRO",
       "LUIZ FELIPE CESAR OLIVA",
       "MARIO",
       "MARQUES",
       "OLAVO",
       "SANTA",
+      "TO RQUA",
       "TORQUATO",
-      "VICENTE",
-      "WAGNER",
-      "WAGNER JORGE BORTOTTO GARCIA"
+      "VICENTE"
      ],
      "quadras": [],
      "atualizada": "",
@@ -2952,35 +2938,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARIOCA-JD..pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARIOCA-JD.-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "5 RUA CARLOS VELLANGIERI LOSCHI",
-      "ARACY ALMEIDA",
-      "CARLOS CASTILHO",
-      "CHICO MENDES",
-      "DEOLINDA QUADROS SILVA",
-      "DINA SFAT",
-      "ELIS REGINA",
-      "ELIZETHE CARDOSO",
-      "GUILHERME VASCONCELOS LEAL",
-      "HENFIL",
-      "IZAURA RODRIGUES OLIVEIRA",
-      "JOAO NOGUEIRA VIEIRA",
-      "JOAO SALDANHA",
-      "NARA LEAO",
-      "RAUL SEIXAS",
-      "SILVIO AYALA SILVEIRA",
-      "VIOLETA MELLO VIEIRA",
-      "YARA AMARAL",
-      "ZACARIAS MOURAO"
-     ],
-     "quadras": [
-      "A"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -3006,23 +2967,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-VILA-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "1 JULHO",
-      "BANDEIRAS",
-      "BERNARDO FRANCO BAIS",
-      "BRILHANTE",
-      "FABIO ZAHRAN",
-      "HENRIQUE VASQUES",
-      "SALGADO FILHO",
-      "SANTA AMELIA",
-      "SANTO ANTONIO"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -3032,7 +2980,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-BAIS.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-BAIS-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -3089,7 +3037,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CASTELO-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CASTELO-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -3116,10 +3064,20 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CATARINA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/catarinaii-v-prefcg-1654697650.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "AMADEU LUZ",
+      "ANA CINTRA",
+      "CHAVAL",
+      "FIDALGA",
+      "ISMAEL SILVA",
+      "ODUVALDO VIANA FILHO",
+      "RAUL BRUNINI",
+      "SERGIO PORTO",
+      "TORQUATO NETO"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -3267,7 +3225,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CENTRO-OESTE-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CENTRO-OESTE-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -3283,7 +3241,6 @@
       "JARDIM BONITO",
       "LEOLINA DIAS MARTINS",
       "MANE GARRINCHA",
-      "MARIA LOURDES VIEIRA MATOS",
       "MEDRADO",
       "MURITIBA",
       "PATOS",
@@ -3622,11 +3579,15 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CHACARA-VENDAS.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CHACARA-VENDAS-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
      "ruas": [
+      "07 02",
+      "07 12",
+      "09 12",
       "ANGELICA",
+      "AREA A1 AREA A1",
       "AUGUSTO LEITE FIGUEIREDO",
       "BEATRIZ BARROS BUMLAI",
       "CAETANO ROSA",
@@ -3637,11 +3598,16 @@
       "JOSE TAVARES COUTO",
       "KARLA MARQUES COURY DERZI",
       "NELSON FIGUEIREDO JUNIOR",
+      "QUADRA",
       "VENDAS",
       "VICOSA",
       "VIDIGAL"
      ],
-     "quadras": [],
+     "quadras": [
+      "01",
+      "5",
+      "7"
+     ],
      "atualizada": "",
      "temTexto": true
     }
@@ -4862,17 +4828,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CRISTALDO-LOT.-MUN..pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CRISTALDO-LOT.-MUN.-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [
-      "CRISTALDO",
-      "JOHANNESBURGO",
-      "NOVA IORQUE"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -4909,13 +4868,18 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DO-CRUZEIRO-B...pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/cruzeirodosul-v-prefcg-1651147180.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "MINAS GERAIS",
+      "ONOCIETO SEVERO MONTEIRO",
+      "SAMUEL FREITAS SANTOS",
+      "VIRGILIO ALVES CHAVES"
+     ],
      "quadras": [],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -5251,7 +5215,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DOM-PEDRITO-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DOM-PEDRITO-VILA-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -5300,42 +5264,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DR.ALBUQUERQUE-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DR.ALBUQUERQUE-V-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "ANTONIETA BORGES",
-      "ANTONIO NERCINO",
-      "BERNA",
-      "CRISTALINA",
-      "D ELISA",
-      "DELFINA BORGES",
-      "DOLAR",
-      "EMANUEL",
-      "FLAVIO MATOS",
-      "JULIO",
-      "LIBRA",
-      "MAGNUS FONTAINE",
-      "MAJOR",
-      "MARCOS",
-      "MARGARETH",
-      "MARIA",
-      "MIRIAM",
-      "MONTE",
-      "MONTE SIAO",
-      "MOTORISTAS",
-      "NOROESTE",
-      "NOROESTERUA OPERARIOS",
-      "PHEBUS LAMBERT",
-      "PLANALTO",
-      "RAMALHO",
-      "VASCO GAMA",
-      "VITOR HUGO",
-      "WERNECK"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -5383,7 +5315,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DUQUE-DE-CAXIAS-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DUQUE-DE-CAXIAS-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -5444,13 +5376,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ENTRONCAMENTO-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ENTRONCAMENTO-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -5510,21 +5439,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESPLANADA-V.2-SEC..pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESPLANADA-V.2-SEC.-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "14 JULHO",
-      "CURUCU",
-      "CURUPAITI",
-      "LAGUNA",
-      "LOMAS",
-      "PRES ERNESTO GEISEL",
-      "TUIUTI"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -5572,12 +5490,19 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTEPHANIA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTEPHANIA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "ASSIS CHATEAUBRIAND",
+      "BEZERRA MENEZES",
+      "CORONEL BALDUINOAVENIDA AMERICA",
+      "CYRO BUENO",
+      "NOROESTE",
+      "RIACHUELO"
+     ],
      "quadras": [],
-     "atualizada": "",
+     "atualizada": "26/09/2025",
      "temTexto": true
     }
    ]
@@ -5588,13 +5513,24 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/04/ESTRELA-PARQUE11.pdf",
-     "upload": "2017-04",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTRELA-PARQUE-1.pdf",
+     "upload": "2017-01",
      "versoes": 30,
-     "ruas": [],
+     "ruas": [
+      "ADOFINO",
+      "ANTONIO SILVA XANGO",
+      "ERNESTO ANTONIO FIGUEIRO",
+      "FRANCISCO GALVAO PAIM",
+      "HILDA SILVA CABRAL",
+      "JOAO",
+      "LOURENCO ALVES COSTA",
+      "MANOEL ALCOVA FILHO",
+      "NELSON GONCALVESRUA DALILA ARAUJO GARCIA",
+      "TEREZA GARCEZ PAIM"
+     ],
      "quadras": [],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -5604,10 +5540,34 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTRELA-DALVA-II-JARDIM.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTRELA-DALVA-II-JARDIM-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "ARACRUZ",
+      "BRINCO PRINCESA",
+      "CAMELO",
+      "CEGONHA",
+      "CIGARRA",
+      "CISNE",
+      "DROMEDARIO",
+      "FEIRA",
+      "FLAMINGO",
+      "GARCA",
+      "JESUITA",
+      "LEAO",
+      "LINCE",
+      "MANGUSTO",
+      "MARQUES LEAO",
+      "NOSSO SENHOR BONFIM",
+      "OULIVENCA",
+      "PALMEIRAIS",
+      "PANAMERICANA",
+      "RETIRO",
+      "SIMOES",
+      "TAMANDUA",
+      "UIRAPURU"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -5883,13 +5843,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/FLAMBOYANT-II-RES.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/FLAMBOYANT-II-RES-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -5915,10 +5872,14 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/FLORESTA-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/FLORESTA-VILA-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [],
+     "ruas": [
+      "ORPHEU BAIS",
+      "PAISSANDU",
+      "PRES"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": false
@@ -6015,7 +5976,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DOS-GIRASSOIS-PQ-RES-Folha-01.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DOS-GIRASSOIS-PQ-RES-Folha-01-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -6111,15 +6072,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/GLORIA-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/GLORIA-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "VINTE QUATRO"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -6161,16 +6117,14 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/GRANJA-SAO-LUIZ.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/GRANJA-SAO-LUIZ-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
       "ANA LUIZA SOUZA",
       "BARRABAS",
-      "GRANJA SAO LUIZ",
       "HORTO",
-      "PASCHOAL",
-      "SANTA"
+      "PASCHOAL"
      ],
      "quadras": [],
      "atualizada": "08/06/2022",
@@ -7015,7 +6969,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/INDIANA-PARK-LOT.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/INDIANA-PARK-LOT-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -7029,7 +6983,7 @@
       "TULIOABRAO"
      ],
      "quadras": [],
-     "atualizada": "10/03/2023",
+     "atualizada": "05/06/2023",
      "temTexto": true
     }
    ]
@@ -7486,48 +7440,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ITATIAIA-BAIRRO-RESIDENCIAL.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ITATIAIA-BAIRRO-RESIDENCIAL-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "02 SETEMBRO",
-      "10 MAIO",
-      "AMELIA RIBEIRO SOUZA",
-      "ANA PAULA FERNANDES",
-      "ANTONIO CARLOS VALE",
-      "ASSEF BUAINAIN",
-      "AURY VASCONCELOS",
-      "AVELINA CORREA",
-      "AYD SARAVY SOUZA",
-      "BRAULIO SOUZA",
-      "CONDE SAO JOAQUIM",
-      "DOIS IRMAOS",
-      "DONA ZIZA",
-      "DORGIVAL SALVIANO SILVA",
-      "ERCY CUNHA MARTINS",
-      "FINAL",
-      "FRANCISCO PAULA SOUZA",
-      "FRANKLIN PAEL",
-      "FREDERICO ORNELAS SARAVY",
-      "HEITOR LABURU",
-      "JOAO CASSIMIRO",
-      "JOAOCASSIMIRO29",
-      "JORGE LUIZ ANCHIETA CURADO",
-      "JOSE MARCOS FONSECA",
-      "JOSE NOGUEIRA VIEIRA",
-      "LUIZ GOES",
-      "MANOEL OLEGARIO SILVA",
-      "MARIA SCATENA",
-      "NILO",
-      "NORBERTO RIBEIRO SOUZA",
-      "SANTA MARINA",
-      "SEBASTIAO SANTOS",
-      "SILVIO ROMERO",
-      "TRES BARRAS"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -7971,19 +7887,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/LAUDELINA-MACHADO-DOS-SANTOS-DESMEMB.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/LAUDELINA-MACHADO-DOS-SANTOS-DESMEMB-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [
-      "ANTONIO MARIA COELHO",
-      "ESPIRITO SANTO",
-      "GOIAS",
-      "MANOEL INACIO SOUZA",
-      "VILHENA"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -8344,7 +8251,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MACIEL-VILA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MACIEL-VILA-3.pdf",
      "upload": "2017-01",
      "versoes": 12,
      "ruas": [
@@ -8543,44 +8450,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MANSUR-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MANSUR-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "ABRAO CALUX",
-      "ALICE BARBOSA LOPES",
-      "AMELIA ALVES PACHE",
-      "AMELIA TOGNINI",
-      "ARAUJO LIMA",
-      "ARI COELHO OLIVEIRA NETO",
-      "BOM PASTOR",
-      "DOMINGOS JORGE VELHO",
-      "FELIPE CAMARAO",
-      "FRANCISCO PEREIRA LIMA",
-      "JANE RODRIGUES PACHE",
-      "JOSE ANCHIETA",
-      "KLAUS STUHRK",
-      "LUIZ C ALENCAR",
-      "LUIZ CHARBEL",
-      "MANOEL FREDERICO PACHE",
-      "MARCELINO GOMES",
-      "MARCINA",
-      "MARCO",
-      "MARIA OLIVA",
-      "MIGUEL SUTIL",
-      "NAZIRA CHARBEL",
-      "NESTOR FREDERICO PACHE",
-      "PACHE",
-      "RITA VIEIRA ANDRADE",
-      "SANDRA A LIMA",
-      "SAO REMO",
-      "TULIO ABRAO"
-     ],
-     "quadras": [
-      "06"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -8675,37 +8548,13 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARAJOARA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARAJOARA-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ARARAQUARA",
-      "BADEJO",
-      "CAFEZAIS",
-      "CURVELO",
-      "EMBUS",
-      "ENCHOVA",
-      "GAROUPA",
-      "GUAIRA",
-      "GUATAMBUS",
-      "JACUARUNA",
-      "JOAQUIM",
-      "JOAQUIM PINTO",
-      "JOB REZENDE MIRANDA",
-      "LEOLINA DIAS",
-      "LEVI PEREIRA",
-      "MARAJOARA",
-      "MOREIA",
-      "PINHEIRAIS",
-      "PIRAPITINGA",
-      "ROBALO",
-      "SAO PIO PIETRELCINA",
-      "TABARANA",
-      "TAMBAQUI",
-      "TIMBOS",
-      "TRIANGULO MINEIRO"
+     "ruas": [],
+     "quadras": [
+      "N"
      ],
-     "quadras": [],
      "atualizada": "",
      "temTexto": true
     }
@@ -8938,16 +8787,13 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARLI-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARLI-V-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
       "I B I",
-      "I L O",
-      "I Q U",
       "L U C",
       "M O S A",
-      "N A O",
       "O R U A",
       "O S O"
      ],
@@ -8979,14 +8825,15 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MATA-DO-JACINTO_F2.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MATA-DO-JACINTO_F2-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
       "ALBERTO ARAUJO ARRUDA",
       "CONSUL ASSAF TRAD",
       "JOAO",
-      "JOSE ANACHE"
+      "JOSE ANACHE",
+      "ORCIRIO THIAGO"
      ],
      "quadras": [],
      "atualizada": "",
@@ -9235,32 +9082,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MONTE-CASTELO-B.-setor-01.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MONTE-CASTELO-B.-setor-01-4.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "ruas": [
-      "13 JUNHO",
-      "ALIPIO SOARES VARGAS",
-      "CASTRO FARIA",
-      "CORUMBA",
-      "DOUTOR MEIRELES",
-      "HAITI",
-      "HAVAIRUA SORRISO",
-      "JOSE ALBERTO PEREIRA",
-      "JULIA",
-      "MASCARENHAS MORAES",
-      "MONTE CASTELO",
-      "NAPOLES",
-      "OLEGARIA LACERDA SOUZA",
-      "ONORIA MARTINS PEREIRA",
-      "PISTOIA",
-      "PRESIDENTE DUTRA",
-      "SANTA MARIA",
-      "SAO JOAO BOSCO"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -9270,7 +9095,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MONTE-CASTELO-B-setor-1A.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MONTE-CASTELO-B-setor-1A-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -9669,7 +9494,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MORADIA-DO-SOL.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MORADIA-DO-SOL-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
@@ -9685,13 +9510,49 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MORENINHA-III-NUC-HABIT.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/moreninhaiinuchabit-prefcg-1665149075.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [],
-     "quadras": [],
+     "ruas": [
+      "ABATI",
+      "ABELIA",
+      "ACARIUBA",
+      "ALTO",
+      "ANACA",
+      "ANANI",
+      "ARIA",
+      "ARINA",
+      "ARITI",
+      "ARUAQUE",
+      "BARREIRAS",
+      "BARUERI",
+      "BAUERI",
+      "IVETE VIEIRA SANTOS",
+      "MAIA",
+      "MAMBARE",
+      "MANAJO",
+      "MARIATE",
+      "MATANAVIS",
+      "MERITI",
+      "MUCURI",
+      "OPARIES",
+      "PACAVIRA",
+      "PALMACIA",
+      "PARIRIS",
+      "PATIOBA",
+      "PEDRA BRANCA",
+      "TAJA",
+      "TIMBU",
+      "TINGUACU"
+     ],
+     "quadras": [
+      "23A",
+      "50",
+      "82A",
+      "82B"
+     ],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -10015,10 +9876,23 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOGUEIRA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOGUEIRA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "12 OUTUBRO",
+      "ALBINO",
+      "ARACATUBA",
+      "BATISTA",
+      "BICUDO",
+      "BOM JESUS",
+      "CUMBICA",
+      "QUINCAS VIEIRA",
+      "RAIMUNDO FERREIRA SILVA",
+      "RESENDES",
+      "SANTA QUITERIA",
+      "SERGIO ALEXANDRE LEMOS"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -10453,23 +10327,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOSSA-SENHORA-DA-CONCEICAO-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOSSA-SENHORA-DA-CONCEICAO-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ABDALLA JABOUR",
-      "ARCO VERDE",
-      "LAUREANO",
-      "MARQUES",
-      "OVIDEO",
-      "PEDRO AMERICO",
-      "PREFEITO HERACLITO JOSE",
-      "SEMINARIO",
-      "THEODOMIRO"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -10582,7 +10443,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 14,
      "ruas": [
@@ -10834,29 +10695,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-CAMPO-GRANDE-BLOCO-08.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-CAMPO-GRANDE-BLOCO-08-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [
-      "02 TRAV",
-      "03 RUA",
-      "05 BLOCO",
-      "07 RUA",
-      "3 ENTRE AS RUAS",
-      "70 RUA",
-      "77 RUA",
-      "78 AVENIDA",
-      "79 AVENIDA WILSON PAES BARROS",
-      "80 RUA",
-      "83RUA",
-      "85 AVENIDA",
-      "87 RUA"
-     ],
-     "quadras": [
-      "137"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -11111,10 +10953,13 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-LIMA-BAIRRO-02.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-LIMA-BAIRRO-02-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "Stream has ended unexpectedly"
+     "ruas": [],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": false
     }
    ]
   },
@@ -11124,7 +10969,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-LIMA-BAIRRO-03.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-LIMA-BAIRRO-03-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
@@ -11251,42 +11096,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-TIRADENTES-B.-RESID.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-TIRADENTES-B.-RESID-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ABILIO SOARES",
-      "ALVARO SILVEIRA",
-      "ANA PAULA FERNANDES",
-      "ANTONIO MARQUES",
-      "ARABUTA",
-      "BABILONIA",
-      "CANINDE",
-      "CONDE SAO JOAQUIM",
-      "DIVA FERREIRA",
-      "DOIS IRMAOS",
-      "DOMINGOS MORAES",
-      "DONA ROSEMARIA",
-      "FRANCISCO RODRIGUES ARANDA",
-      "HONORIA CORREA",
-      "JOAO",
-      "JORGE",
-      "LOIOLA",
-      "MARIA SCATENA",
-      "MARREY JUNIOR",
-      "NILO",
-      "NOVA TIRADENTES",
-      "OCEANIA",
-      "PRESIDENTE",
-      "RANCHEIRO",
-      "RETORNO",
-      "ROMEU CAMARGO",
-      "SANTOS",
-      "TEIXEIRA SILVA"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -11654,10 +11467,21 @@
     {
      "folha": 1,
      "de": 2,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OESTE-V.-FOLHA-1-2-Model.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OESTE-V-FOLHA-1-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [],
+     "ruas": [
+      "CANOINHAS",
+      "DOM ANTONIO BARBOSA",
+      "IBIAPINA",
+      "MARABA",
+      "MIGUEL VIEIRA FERREIRA",
+      "PRESIDENTE VARGAS",
+      "PROTETICO",
+      "RIALMA",
+      "RIBEIRAO LIMPO",
+      "SANTO AFONSO"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -11718,31 +11542,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OLINDA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OLINDA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "A L DUARTE",
-      "AIDE SOUZA",
-      "ANDRE LUIZ",
-      "CORCOVADO",
-      "COSTA SILVA",
-      "FERRO NOROESTE BRASIL",
-      "GLAUCE ROCHA",
-      "IBATE",
-      "JOAQUIM MANOEL SOUZA",
-      "JULIO ANFFE",
-      "MAJOR GUMERCINDO BRUNO BORGES",
-      "MARCILIO DIAS",
-      "MONTESE",
-      "NOROESTE",
-      "PAO ACUCAR",
-      "PENEDO",
-      "URICURI"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -11768,7 +11571,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OLIVEIRA-I-RES.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OLIVEIRA-I-RES-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -11990,7 +11793,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PACAEMBU-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PACAEMBU-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -12061,31 +11864,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PANORAMA-B.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PANORAMA-B-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [
-      "01 18A",
-      "02 29",
-      "05 10",
-      "05 26",
-      "06 12",
-      "11 1A13",
-      "13 01 A",
-      "21 11",
-      "22 1A",
-      "23 01",
-      "23 23",
-      "I O S",
-      "I T A",
-      "R LEV"
-     ],
-     "quadras": [
-      "27",
-      "R"
-     ],
-     "atualizada": "09/11/2023",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -12116,29 +11898,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PARADISO-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PARADISO-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ANGELA",
-      "ANTONIO",
-      "ARARAS",
-      "CARLOTA",
-      "DOM ANTONIO BARBOSA",
-      "FRANCISCO BARBATORUA CRISTOVAO BARROS",
-      "FRUTAL",
-      "FRUTOS BARBOSA",
-      "HANNA",
-      "MASCARENHAS MORAES",
-      "OLARIO",
-      "OTAVIO",
-      "OVIDIO",
-      "PEDRO",
-      "TAMANDARE",
-      "TRES",
-      "WALDOMIRO",
-      "YOUSSIF"
-     ],
+     "ruas": [],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -12167,8 +11930,8 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/04/LOTEAMENTO-PARAISO-DO-LAGEADO.pdf",
-     "upload": "2017-04",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/paraiso-v-prefcg-1666035665.pdf",
+     "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
      "quadras": [],
@@ -12585,28 +12348,37 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PIRATININGA-JARDIM.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PIRATININGA-JARDIM-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
       "AIMORE",
+      "ALCOFORADO",
+      "ANCHIETA",
       "ANHANGUERA",
       "ANHUMAS",
       "BANDEIRAS",
       "BENEDITINOS",
+      "CAICARA",
       "COROADOS",
-      "DONA CARLOTARUA ANCHIETA",
+      "DONA CARLOTA",
+      "DOSBENEDITINOS",
+      "DOSJASMINS",
       "ESTEVAO ALVES RIBEIRO",
+      "HIPODROMO",
       "JASMINS",
       "MANOEL COSTA LIMA",
-      "MANOEL VIEIRA SOUZARUA ALCOFORADO",
+      "MANOEL VIEIRA SOUZA",
       "MONTEVIDEO",
       "NOVE JULHO",
+      "NOVE JULHORUA ANHANGUERA",
       "PASTEUR",
       "PAULISTA",
       "PEDRO TOLEDO",
       "PORFIRIO BRITO",
-      "TUPA"
+      "TUPA",
+      "TUPARUA TUPA",
+      "VOLUNTARIOS PATRIA"
      ],
      "quadras": [],
      "atualizada": "",
@@ -12620,7 +12392,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/POLO-EMPRESARIAL-OESTE.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/POLO-EMPRESARIAL-OESTE-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -12629,7 +12401,7 @@
       "YARA AMARAL"
      ],
      "quadras": [],
-     "atualizada": "10/08/2022",
+     "atualizada": "",
      "temTexto": true
     }
    ]
@@ -12802,45 +12574,15 @@
     {
      "folha": 1,
      "de": 2,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/portinhofredericopache-folha1-2-prefcg-1671652238.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PORTINHO-FREDERICO-PACHE-Folha1-2-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "ruas": [
-      "ANDRELANDIA",
-      "BOLIVAR",
-      "CERQUILHO",
-      "COROA",
-      "CORONEL",
-      "CRUZEIRO",
-      "DRACMA",
-      "FERNAO DIAS",
-      "FLORIM",
-      "FRANCO",
-      "GUARANI",
-      "JUNQUEIROPOLIS",
-      "LEMPIRA",
-      "MARCO",
-      "MATUTINA",
-      "RUPIA",
-      "SANTA LINA",
-      "SANTANA",
-      "SAO REMO",
-      "SERRA PARIMA",
-      "SIDERAL",
-      "SPIPE CALARGE",
-      "SUCRE",
-      "TRICORDIANO"
-     ],
-     "quadras": [
-      "S"
-     ],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "<urlopen error timed out>"
     },
     {
      "folha": 2,
      "de": 2,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2019/06/portinho-frederico-pache-folha2-2-1634216867.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2019/06/PORTINHO-FREDERICO-PACHE-Folha2-2.pdf",
      "upload": "2019-06",
      "versoes": 4,
      "ruas": [
@@ -12899,7 +12641,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PRAIA-DA-URCA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PRAIA-DA-URCA-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
@@ -13049,7 +12791,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DAS-REGINAS-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DAS-REGINAS-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 10,
      "ruas": [
@@ -13489,7 +13231,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-BRANCA-2a-SECCAO-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-BRANCA-2a-SECCAO-V-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -13766,26 +13508,11 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/santa-felicidade-jd-1625500103.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/santafv-prefcg-1670511774.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [
-      "ANTONIO",
-      "ARCEBURGO",
-      "ARGIRITA",
-      "CELESTE",
-      "ELOY",
-      "GURY MARQUES",
-      "JACQUES RODRIGUES",
-      "JOSE",
-      "MAURICIO",
-      "PEDRO",
-      "ROQUE"
-     ],
-     "quadras": [
-      "E1",
-      "E2"
-     ],
+     "ruas": [],
+     "quadras": [],
      "atualizada": "",
      "temTexto": true
     }
@@ -13909,13 +13636,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-MARIA-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-MARIA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -13978,7 +13702,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-ROSA-V1.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/santarosa-v-prefcg-1661350122.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [],
@@ -13994,10 +13718,16 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-URSULA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-URSULA-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
+     "ruas": [
+      "ALDEBARA",
+      "DOM HENRIQUE",
+      "DOMINGOS",
+      "JOAO",
+      "LUIS"
+     ],
      "quadras": [],
      "atualizada": "",
      "temTexto": true
@@ -14197,13 +13927,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTOS-GOMES-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTOS-GOMES-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -14229,7 +13956,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-BENTO-JARDIM.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-BENTO-JARDIM-3.pdf",
      "upload": "2017-01",
      "versoes": 12,
      "ruas": [
@@ -14285,7 +14012,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-CAETANO-B.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-CAETANO-B-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -14990,7 +14717,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SILVIA-V..pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SILVIA-V.-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -15166,41 +14893,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SITIOCAS-ALVORADA.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SITIOCAS-ALVORADA-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "AILTON APARECIDO RUDIS",
-      "ALUIZIO GOMES SILVA FILHO",
-      "ARLINDO FERREIRA BARBOSA",
-      "ATILIO FARINA",
-      "BARSA",
-      "BEETHOVEN",
-      "CADAJAS",
-      "CARAVELAS",
-      "CARLOS FARINA",
-      "CARLOS GARDEL",
-      "CARLOTA MASSA FARINA",
-      "DEMETRIO AMARAL",
-      "DOLORES DURAN",
-      "FILOMENA SEGUNDO NASCIMENTO",
-      "FRANCISCO SOUZA",
-      "JOANA AGUIRRE DENIZ",
-      "JOAO DELFINO",
-      "JULIO CONSTANTINO",
-      "MANUEL CRESCENTE SILVA",
-      "MARIA VIRGINIA PIMENTEL",
-      "NOEMI KRUG CENI",
-      "PAULO REYNO OLIVEIRA",
-      "POLO SUL",
-      "PRES LINCON",
-      "SALOMAO ABDALA",
-      "SANTINA DELFINO SANCHES",
-      "VICTORIANO STECH"
-     ],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": true
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
@@ -15392,12 +15088,34 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TALISMA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TALISMA-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
+     "ruas": [
+      "AGUANIL",
+      "ARACA",
+      "ARACAI",
+      "CALAFATE",
+      "CARLOS LEITE",
+      "JACINTO MAXIMO GOMES",
+      "JACUTINGA",
+      "PERIQUITO",
+      "SERRA ALEGRIA",
+      "SERRA ARARAS",
+      "SERRA BOA ESPERANCA",
+      "SERRA BODOQUENA",
+      "SERRA CAIAPOS",
+      "SERRA DIVISOES",
+      "SERRA DIVISOR",
+      "SERRA GERAL",
+      "SERRA IMERI",
+      "SERRA MARACAJU"
+     ],
+     "quadras": [
+      "25A",
+      "25B"
+     ],
+     "atualizada": "22/10/2024",
      "temTexto": true
     }
    ]
@@ -15440,13 +15158,10 @@
     {
      "folha": 2,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TAQUARAL-BOSQUE-FOLHA-02.zip.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TAQUARAL-BOSQUE-FOLHA-02.zip-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "ruas": [],
-     "quadras": [],
-     "atualizada": "",
-     "temTexto": false
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -15706,57 +15421,10 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TERRAS-ALPHA-CAMPO-GRANDE.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TERRAS-ALPHA-CAMPO-GRANDE-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [
-      "ABADIA OLIVEIRA LIMA",
-      "AGERATO",
-      "AURINIA",
-      "BALIANA",
-      "BIANOR",
-      "CAMBOCICA",
-      "CARVOEIRO",
-      "CLARAIBA",
-      "COLERINHA",
-      "COTIARA",
-      "CRINDIUVA",
-      "GABIROBA",
-      "GRAVITINGA",
-      "GUAIUVIRA",
-      "GUARAIUVA",
-      "IMARES",
-      "ITAIMBE",
-      "ITAIPAVA",
-      "ITAMBE",
-      "ITAPE",
-      "ITAPEMA",
-      "ITAPIRI",
-      "ITAPIRINGA",
-      "ITAUBA",
-      "KERRIA",
-      "MANGONA",
-      "MAROLO",
-      "MONJOLEIRO",
-      "MONTE SERRAT",
-      "MURTA",
-      "PAINA CAMPO",
-      "PASSUARE",
-      "PAUBA",
-      "PITOMBEIRA",
-      "SIPARUNA",
-      "TAIUVA",
-      "TINGUI",
-      "TSIU",
-      "TUCANEIRO",
-      "VELUDO",
-      "VERNONIA"
-     ],
-     "quadras": [
-      "S"
-     ],
-     "atualizada": "06/02/2023",
-     "temTexto": true
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
@@ -16006,7 +15674,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TIJUCA-II-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TIJUCA-II-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
      "ruas": [
@@ -16114,10 +15782,11 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NUCLEO-TIRADENTES-LOT.-MUN.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NUCLEO-TIRADENTES-LOT.-MUN-3.pdf",
      "upload": "2017-01",
      "versoes": 8,
      "ruas": [
+      "03 1",
       "AURIVERDE",
       "AVALON",
       "BABILONIA",
@@ -16125,6 +15794,7 @@
       "BELA CINTRA",
       "CLARINETA",
       "CORONEL SALUSTIANO LIMA",
+      "DALVA OLIVEIRA",
       "DONA ZULMIRA",
       "FLAUTA",
       "JOSE NOGUEIRA VIEIRA",
@@ -16136,7 +15806,7 @@
       "PANDEIRO",
       "PISTAO",
       "ROUXINOL",
-      "SAN MARTIM",
+      "SAN MARTIN",
       "SAUDADE",
       "SILVINO",
       "TUBA",
@@ -16223,13 +15893,22 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TUPACERETAN-V.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TUPACERETAN-V-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "ruas": [],
+     "ruas": [
+      "25 DEZEMBRO",
+      "BAHIA",
+      "CARLOS HUGUENEY",
+      "EUCLIDES CUNHA",
+      "JOSE ABRAO",
+      "OSWALDO CRUZ",
+      "PIRATININGA",
+      "PRINCESA ISABEL"
+     ],
      "quadras": [],
      "atualizada": "",
-     "temTexto": false
+     "temTexto": true
     }
    ]
   },
@@ -16377,7 +16056,7 @@
     {
      "folha": 1,
      "de": null,
-     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/UMUARAMA-JD.pdf",
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/UMUARAMA-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
      "ruas": [
@@ -16386,7 +16065,7 @@
       "S I D N C I A L"
      ],
      "quadras": [],
-     "atualizada": "16/07/2018",
+     "atualizada": "30/09/2022",
      "temTexto": true
     }
    ]
