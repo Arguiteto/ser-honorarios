@@ -1,12 +1,12 @@
 {
- "geradoEm": "2026-12-03T20:50Z",
+ "geradoEm": "2026-12-04T17:59Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 552,
   "folhas": 587,
   "duplicatasDescartadas": 1225,
-  "folhasLidas": 559,
-  "folhasPendentes": 28
+  "folhasLidas": 583,
+  "folhasPendentes": 4
  },
  "loteamentos": {
   "143JARDIMCOLORADO": {
@@ -1319,7 +1319,17 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/APRAZIVEL-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "AMAZONAS",
+      "EDUARDO SANTOS PEREIRA",
+      "JOAO CRIPPA",
+      "PEDRO CELESTINO",
+      "PERNAMBUCO",
+      "SAO PAULO"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -1665,7 +1675,33 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/AUXILIADORA-JD-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ADOLFO FRANCISCO CARLOS",
+      "ARI COELHO OLIVEIRA NETO",
+      "ASSUNCAO",
+      "BERNARDINA COUTINHO",
+      "DJALMA COELHO",
+      "DON DUARTE COSTA",
+      "ELIAS MARTINS",
+      "GABRIEL DEL PINO",
+      "JOAQUIM DINIZ",
+      "JOSE LUIZ CARNEIRO CAMARGO",
+      "LAURO ARRUDA MENDES FILHO",
+      "LAZARA DELFINO",
+      "LUIZ ALVES",
+      "LUIZ CHARBEL",
+      "LUIZ COUTINHO ALENCAR",
+      "MARIA AUXILIADORA DINIZ LABURU",
+      "RENATO VINHOLES FERREIRA",
+      "RIO BONITO",
+      "RITA VIEIRA ANDRADE",
+      "TOROS PUXIAN"
+     ],
+     "quadras": [
+      "18"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -2075,7 +2111,20 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELLINATE-PQ.-RES-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "DONA FRANCISCA TORRACA BELLINATE",
+      "IVOLANDIA",
+      "JOSE BARBOSA RODRIGUES",
+      "JULIO CASTILHO",
+      "MORRO PILAR",
+      "PINDARE MIRIM",
+      "WANDERLEY PAVAO"
+     ],
+     "quadras": [
+      "1"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -2941,7 +2990,32 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARIOCA-JD.-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error [Errno 111] Connection refused>"
+     "ruas": [
+      "5 RUA CARLOS VELLANGIERI LOSCHI",
+      "ARACY ALMEIDA",
+      "CARLOS CASTILHO",
+      "CHICO MENDES",
+      "DEOLINDA QUADROS SILVA",
+      "DINA SFAT",
+      "ELIS REGINA",
+      "ELIZETHE CARDOSO",
+      "GUILHERME VASCONCELOS LEAL",
+      "HENFIL",
+      "IZAURA RODRIGUES OLIVEIRA",
+      "JOAO NOGUEIRA VIEIRA",
+      "JOAO SALDANHA",
+      "NARA LEAO",
+      "RAUL SEIXAS",
+      "SILVIO AYALA SILVEIRA",
+      "VIOLETA MELLO VIEIRA",
+      "YARA AMARAL",
+      "ZACARIAS MOURAO"
+     ],
+     "quadras": [
+      "A"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -2970,7 +3044,39 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-VILA-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "1 JULHO",
+      "BANDEIRAS",
+      "BERNARDO FRANCO BAIS",
+      "BRILHANTE",
+      "FABIO ZAHRAN",
+      "HENRIQUE VASQUES",
+      "SALGADO FILHO",
+      "SANTA AMELIA",
+      "SANTO ANTONIO"
+     ],
+     "quadras": [
+      "01",
+      "02",
+      "03",
+      "03A",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "3A",
+      "9"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -4831,7 +4937,14 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CRISTALDO-LOT.-MUN.-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "CRISTALDO",
+      "JOHANNESBURGO",
+      "NOVA IORQUE"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": false
     }
    ]
   },
@@ -5267,7 +5380,45 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/DR.ALBUQUERQUE-V-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error [Errno 111] Connection refused>"
+     "ruas": [
+      "ANTONIETA BORGES",
+      "ANTONIO N",
+      "ANTONIO N MONTENEGRO",
+      "ANTONIO NERCINO",
+      "BERNA",
+      "CRISTALINA",
+      "D ELISA",
+      "DELFINA BORGES",
+      "DOLAR",
+      "EMANUEL",
+      "FERRO",
+      "FLAVIO MATOS",
+      "JULIO",
+      "LIBRA",
+      "MAGNUS FONTAINE",
+      "MAJOR",
+      "MARCOS",
+      "MARGARETH",
+      "MARIA",
+      "MIRIAM",
+      "MJ GUMERCINDO B BORGESL",
+      "MONTE",
+      "MONTE SIAO",
+      "MOTORISTAS",
+      "MUNICIPIO CAMPO GRANDE",
+      "NOROESTE",
+      "NOROESTERUA OPERARIOS",
+      "PHEBUS LAMBERT",
+      "PLANALTO",
+      "R1 AB",
+      "RAMALHO",
+      "VASCO GAMA",
+      "VITOR HUGO",
+      "WERNECK"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -5379,7 +5530,30 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ENTRONCAMENTO-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "AMARO COUTINHO",
+      "ANTONIO NOGUEIRA FONSECA",
+      "ARROJADO LISBOA",
+      "BARRA BUGRES",
+      "CANDEIAS",
+      "CORUMBA",
+      "CUNHATAI",
+      "GERMANIA",
+      "GRAO MOGOL",
+      "INDAIATUBA",
+      "MAGESTIC",
+      "MANICORE",
+      "MANOEL JOSE SILVA",
+      "NOROESTE",
+      "OSTRAS",
+      "PONTA PORA",
+      "PRAINHA",
+      "SCHNOOR",
+      "WILSON MATTO GROSSO"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -5442,7 +5616,18 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESPLANADA-V.2-SEC.-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "14 JULHO",
+      "CURUCU",
+      "CURUPAITI",
+      "LAGUNA",
+      "LOMAS",
+      "PRES ERNESTO GEISEL",
+      "TUIUTI"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -5846,7 +6031,24 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/FLAMBOYANT-II-RES-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ADONIRAN BARBOSA",
+      "BARAO",
+      "BRASILANDIA",
+      "GRACIOSA",
+      "ITAQUERA",
+      "JACAREPAGUA",
+      "NOGUEIRA",
+      "PLANICIE",
+      "REDENTOR",
+      "SEQUOIA",
+      "SERRA",
+      "TITO MADI",
+      "VALE"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -6075,7 +6277,20 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/GLORIA-VILA-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "BARIRI",
+      "CALARGE",
+      "CALOGERAS",
+      "FERNANDO CORREA COSTA",
+      "JORNALISTA",
+      "QUATORZE",
+      "VINTE QUATRO"
+     ],
+     "quadras": [
+      "03"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -7443,7 +7658,46 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ITATIAIA-BAIRRO-RESIDENCIAL-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "02 SETEMBRO",
+      "10 MAIO",
+      "AMELIA RIBEIRO SOUZA",
+      "ANA PAULA FERNANDES",
+      "ANTONIO CARLOS VALE",
+      "ASSEF BUAINAIN",
+      "AURY VASCONCELOS",
+      "AVELINA CORREA",
+      "AYD SARAVY SOUZA",
+      "BRAULIO SOUZA",
+      "CONDE SAO JOAQUIM",
+      "DOIS IRMAOS",
+      "DONA ZIZA",
+      "DORGIVAL SALVIANO SILVA",
+      "DOSESTUDANTES",
+      "ERCY CUNHA MARTINS",
+      "FINAL",
+      "FRANCISCO PAULA SOUZA",
+      "FRANKLIN PAEL",
+      "FREDERICO ORNELAS SARAVY",
+      "HEITOR LABURU",
+      "JOAO",
+      "JOAO CASSIMIRO",
+      "JORGE LUIZ ANCHIETA CURADO",
+      "JOSE MARCOS FONSECA",
+      "JOSE NOGUEIRA VIEIRA",
+      "LUIZ GOES",
+      "MANOEL OLEGARIO SILVA",
+      "MARIA SCATENA",
+      "NILO",
+      "NORBERTO RIBEIRO SOUZA",
+      "SANTA MARINA",
+      "SEBASTIAO SANTOS",
+      "SILVIO ROMERO",
+      "TRES BARRAS"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -7890,7 +8144,16 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/LAUDELINA-MACHADO-DOS-SANTOS-DESMEMB-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ANTONIO MARIA COELHO",
+      "ESPIRITO SANTO",
+      "GOIAS",
+      "MANOEL INACIO SOUZA",
+      "VILHENA"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -8453,7 +8716,52 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MANSUR-JD-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "01 MANRIA ELZA MEDEIROS RAMALHO",
+      "08 MARIA L M F SOUZA",
+      "09 1",
+      "12 8",
+      "13 12",
+      "14 19",
+      "27 8",
+      "ABRAO CALUX",
+      "ALICE BARBOSA LOPES",
+      "AMELIA ALVES PACHE",
+      "AMELIA TOGNINI",
+      "ARAUJO LIMA",
+      "ARI COELHO OLIVEIRA NETO",
+      "BOM PASTOR",
+      "CHARBEL OUTRO",
+      "DOMINGOS JORGE VELHO",
+      "FELIPE CAMARAO",
+      "FRANCISCO PEREIRA LIMA",
+      "JANE RODRIGUES PACHE",
+      "JOSE ANCHIETA",
+      "KLAUS STUHRK",
+      "L U P 16",
+      "LUIZ C ALENCAR",
+      "LUIZ CHARBEL",
+      "MANOEL FREDERICO PACHE",
+      "MARCELINO GOMES",
+      "MARCINA",
+      "MARCO",
+      "MARIA OLIVA",
+      "MARIO ANTONIO C MELLO",
+      "MIGUEL SUTIL",
+      "NAZIRA CHARBEL",
+      "NESTOR FREDERICO PACHE",
+      "PACHE",
+      "RITA VIEIRA ANDRADE",
+      "SANDRA A LIMA",
+      "SAO REMO",
+      "TULIO ABRAO"
+     ],
+     "quadras": [
+      "02",
+      "06"
+     ],
+     "atualizada": "22/01/2026",
+     "temTexto": true
     }
    ]
   },
@@ -9085,7 +9393,29 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MONTE-CASTELO-B.-setor-01-4.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "13 JUNHO",
+      "ALIPIO SOARES VARGAS",
+      "CASTRO FARIA",
+      "CORUMBA",
+      "DOUTOR MEIRELES",
+      "HAITI",
+      "HAVAIRUA SORRISO",
+      "JOSE ALBERTO PEREIRA",
+      "JULIA",
+      "MASCARENHAS MORAES",
+      "MONTE CASTELO",
+      "NAPOLES",
+      "OLEGARIA LACERDA SOUZA",
+      "ONORIA MARTINS PEREIRA",
+      "PISTOIA",
+      "PRESIDENTE DUTRA",
+      "SANTA MARIA",
+      "SAO JOAO BOSCO"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -10330,7 +10660,20 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOSSA-SENHORA-DA-CONCEICAO-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ABDALLA JABOUR",
+      "ARCO VERDE",
+      "LAUREANO",
+      "MARQUES",
+      "OVIDEO",
+      "PEDRO AMERICO",
+      "PREFEITO HERACLITO JOSE",
+      "SEMINARIO",
+      "THEODOMIRO"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -10698,7 +11041,23 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-CAMPO-GRANDE-BLOCO-08-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "02 TRAV",
+      "03 RUA",
+      "05 BLOCO",
+      "07 RUA",
+      "70 RUA",
+      "77 RUA",
+      "78 AVENIDA",
+      "79 AVENIDA WILSON PAES BARROS",
+      "80 RUA",
+      "83RUA",
+      "85 AVENIDA",
+      "87 RUA"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -11099,7 +11458,42 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/NOVA-TIRADENTES-B.-RESID-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "11 21 A",
+      "ABILIO SOARES",
+      "ALVARO SILVEIRA",
+      "ANA PAULA FERNANDES",
+      "ANTONIO MARQUES",
+      "ARABUTA",
+      "BABILONIA",
+      "CANINDE",
+      "CONDE SAO JOAQUIM",
+      "D LEV",
+      "DIVA FERREIRA",
+      "DOIS IRMAOS",
+      "DOMINGOS MORAES",
+      "DONA ROSEMARIA",
+      "FRANCISCO RODRIGUES ARANDA",
+      "HONORIA CORREA",
+      "JOAO",
+      "JORGE",
+      "LOIOLA",
+      "MARIA SCATENA",
+      "MARREY JUNIOR",
+      "NILO",
+      "NOVA TIRADENTES",
+      "OCEANIA",
+      "PRESIDENTE",
+      "RANCHEIRO",
+      "RETORNO",
+      "ROMEU ALVES CAMARGO",
+      "TEIXEIRA SILVA"
+     ],
+     "quadras": [
+      "24"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -11545,7 +11939,28 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/OLINDA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "A L DUARTE",
+      "AIDE SOUZA",
+      "ANDRE LUIZ",
+      "CORCOVADO",
+      "COSTA SILVA",
+      "FERRO NOROESTE BRASIL",
+      "GLAUCE ROCHA",
+      "IBATE",
+      "JOAQUIM MANOEL SOUZA",
+      "JULIO ANFFE",
+      "MAJOR GUMERCINDO BRUNO BORGES",
+      "MARCILIO DIAS",
+      "MONTESE",
+      "NOROESTE",
+      "PAO ACUCAR",
+      "PENEDO",
+      "URICURI"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
@@ -11867,7 +12282,29 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PANORAMA-B-2.pdf",
      "upload": "2017-01",
      "versoes": 8,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "01 18A",
+      "02 29",
+      "05 10",
+      "05 26",
+      "06 12",
+      "11 1A13",
+      "13 01 A",
+      "21 11",
+      "22 1A",
+      "23 01",
+      "23 23",
+      "I O S",
+      "I T A",
+      "R LEV"
+     ],
+     "quadras": [
+      "27",
+      "B",
+      "R"
+     ],
+     "atualizada": "04/02/2026",
+     "temTexto": true
     }
    ]
   },
@@ -12577,7 +13014,40 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PORTINHO-FREDERICO-PACHE-Folha1-2-3.pdf",
      "upload": "2017-01",
      "versoes": 10,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ANDRELANDIA",
+      "ANTONIO LISBOA",
+      "ARAUJO LIMA",
+      "BOLIVAR",
+      "CERQUILHO",
+      "COROA",
+      "CORONEL",
+      "CRUZEIRO",
+      "DRACMA",
+      "FERNAO DIAS",
+      "FLORIM",
+      "FRANCO",
+      "GUARANI",
+      "JUNQUEIROPOLIS",
+      "LEMPIRA",
+      "MARCO",
+      "MATUTINA",
+      "RUPIA",
+      "SANTA LINA",
+      "SANTANA",
+      "SAO REMO",
+      "SERRA PARIMA",
+      "SIDERAL",
+      "SPIPE CALARGE",
+      "SUCRE",
+      "TRICORDIANO"
+     ],
+     "quadras": [
+      "S",
+      "T"
+     ],
+     "atualizada": "",
+     "temTexto": true
     },
     {
      "folha": 2,
@@ -13639,7 +14109,15 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-MARIA-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "CALOGERAS",
+      "JOAQUIM MANOEL CARVALHO",
+      "LIMA",
+      "MIGUEL COUTO"
+     ],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": false
     }
    ]
   },
@@ -13930,7 +14408,28 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTOS-GOMES-V-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "01 5",
+      "01 7 A",
+      "08 17 A",
+      "ABRAO JULIO RAHE",
+      "AFONSO PENA",
+      "ANTONIO MARIA COELHO",
+      "CEARA",
+      "EUCLIDES CUNHA",
+      "JOSE",
+      "MANOEL INACIO SOUZA",
+      "MATO GROSSO",
+      "PARANA",
+      "PIRATININGA",
+      "SERGIPE"
+     ],
+     "quadras": [
+      "3",
+      "6"
+     ],
+     "atualizada": "12/01/2026",
+     "temTexto": true
     }
    ]
   },
@@ -15161,7 +15660,16 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TAQUARAL-BOSQUE-FOLHA-02.zip-1.pdf",
      "upload": "2017-01",
      "versoes": 4,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "ALEXANDRE HERCULANO",
+      "PANONIA"
+     ],
+     "quadras": [
+      "52",
+      "59"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
