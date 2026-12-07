@@ -1,11 +1,11 @@
 {
- "geradoEm": "2026-12-06T18:08Z",
+ "geradoEm": "2026-12-07T23:01Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
-  "loteamentos": 552,
-  "folhas": 587,
-  "duplicatasDescartadas": 1225,
-  "folhasLidas": 583,
+  "loteamentos": 553,
+  "folhas": 589,
+  "duplicatasDescartadas": 1227,
+  "folhasLidas": 585,
   "folhasPendentes": 4
  },
  "loteamentos": {
@@ -11134,7 +11134,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2021/06/loteamento-nova-conquista-1623763948.pdf",
      "upload": "2021-06",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
@@ -13166,6 +13166,69 @@
      "quadras": [],
      "atualizada": "",
      "temTexto": false
+    }
+   ]
+  },
+  "PROGRESSO": {
+   "nome": "PROGRESSO – B. V",
+   "folhas": [
+    {
+     "folha": 1,
+     "de": null,
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/01/PROGRESSO-V.pdf",
+     "upload": "2026-01",
+     "versoes": 2,
+     "ruas": [
+      "35AE91",
+      "APARECIDA",
+      "ARI COELHO OLIVEIRA",
+      "ARISTOTELES",
+      "COSTA SILVA",
+      "DONADORINHADEFIGUEIREDO",
+      "DONIZETE",
+      "DUARTINA",
+      "ESTEVAO CAPRIATA",
+      "ESTEVAO CAPRIATA ENTRE Q",
+      "ESTEVAOCAPRIATA",
+      "FABIO ZAHRAN",
+      "FREI HENRIQUE COIMBRA",
+      "LIMEIRA",
+      "OCLECIO",
+      "OCLECIO BARBOSA",
+      "PARTE",
+      "PAULO FREIRE",
+      "RUA TOMASEDSON",
+      "RUACARLINDATOGNINI",
+      "SALGADO",
+      "SALGADO FILHO",
+      "SANTA IZILDINHA",
+      "SAO COSME DAMIAO",
+      "SAO MIGUEL",
+      "SENADOR",
+      "TRINDADE",
+      "UNICA",
+      "WINSTON CHURCHILL"
+     ],
+     "quadras": [
+      "48",
+      "5",
+      "51",
+      "59",
+      "66"
+     ],
+     "atualizada": "05/03/2026",
+     "temTexto": true
+    },
+    {
+     "folha": 2,
+     "de": null,
+     "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/12/PROGRESSO-B.-V.-folha-02.pdf",
+     "upload": "2026-12",
+     "versoes": 2,
+     "ruas": [],
+     "quadras": [],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
