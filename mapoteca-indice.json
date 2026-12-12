@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11T03:00Z",
+ "geradoEm": "2026-12-12T02:37Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 553,
@@ -15995,7 +15995,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TERRAS-ALPHA-CAMPO-GRANDE-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
