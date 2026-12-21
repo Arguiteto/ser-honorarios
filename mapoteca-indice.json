@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T15:23Z",
+ "geradoEm": "2026-12-21T19:15Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 553,
@@ -15458,7 +15458,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SITIOCAS-ALVORADA-1.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "Reached maximum number of tokens per stream."
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
