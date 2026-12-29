@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-28T20:27Z",
+ "geradoEm": "2026-12-29T17:17Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 553,
   "folhas": 589,
-  "duplicatasDescartadas": 1208,
+  "duplicatasDescartadas": 1227,
   "folhasLidas": 585,
   "folhasPendentes": 4
  },
@@ -1713,7 +1713,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/01/JD-BALSAMO.pdf",
      "upload": "2026-01",
-     "versoes": 5,
+     "versoes": 6,
      "ruas": [
       "ADELIA AMADO",
       "ADETE SOUZA IRIGUARAY",
@@ -2078,7 +2078,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BELA-VISTA-V-JD-3.pdf",
      "upload": "2017-01",
-     "versoes": 9,
+     "versoes": 10,
      "ruas": [
       "ANTONIO VIEIRA",
       "CAETANO ROSA",
@@ -2369,7 +2369,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/BOSQUE-SANTA-MONICA-II.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [
       "ALPINE",
       "CEZAR AUGUSTO F",
@@ -2989,7 +2989,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARIOCA-JD.-2.pdf",
      "upload": "2017-01",
-     "versoes": 7,
+     "versoes": 8,
      "ruas": [
       "5 RUA CARLOS VELLANGIERI LOSCHI",
       "ARACY ALMEIDA",
@@ -3971,7 +3971,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/COLIBRI_JD.pdf",
      "upload": "2017-01",
-     "versoes": 5,
+     "versoes": 6,
      "ruas": [
       "AMERICO DIAS FERRAZ",
       "EDUARDO RAZUK JORGE",
@@ -5615,7 +5615,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESPLANADA-V.2-SEC.-2.pdf",
      "upload": "2017-01",
-     "versoes": 7,
+     "versoes": 8,
      "ruas": [
       "14 JULHO",
       "CURUCU",
@@ -7358,7 +7358,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ITALIA-JD.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [
       "AGOSTIM NACHIF",
       "AMARO CASTRO LIMA",
@@ -8143,7 +8143,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/LAUDELINA-MACHADO-DOS-SANTOS-DESMEMB-1.pdf",
      "upload": "2017-01",
-     "versoes": 3,
+     "versoes": 4,
      "ruas": [
       "ANTONIO MARIA COELHO",
       "ESPIRITO SANTO",
@@ -8516,7 +8516,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MACIEL-VILA-3.pdf",
      "upload": "2017-01",
-     "versoes": 10,
+     "versoes": 12,
      "ruas": [
       "01 04",
       "05 18",
@@ -9097,7 +9097,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARLI-V-2.pdf",
      "upload": "2017-01",
-     "versoes": 7,
+     "versoes": 8,
      "ruas": [
       "I B I",
       "L U C",
@@ -12337,7 +12337,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PARADISO-V-1.pdf",
      "upload": "2017-01",
-     "versoes": 5,
+     "versoes": 6,
      "ruas": [],
      "quadras": [],
      "atualizada": "",
@@ -13790,7 +13790,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-CAMELIA-B.pdf",
      "upload": "2017-01",
-     "versoes": 3,
+     "versoes": 4,
      "ruas": [
       "FRANKLIN CASSIANO SILVA",
       "JASMELINDA FERREIRA CARVALHO",
@@ -13852,7 +13852,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-DOROTHEA-V.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [],
      "quadras": [],
      "atualizada": "",
@@ -14192,7 +14192,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SANTA-MARIA-SITIO.pdf",
      "upload": "2017-01",
-     "versoes": 3,
+     "versoes": 4,
      "ruas": [
       "JULIO CESAR ALAMY",
       "N 11",
@@ -14520,7 +14520,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-BENTO-JARDIM-3.pdf",
      "upload": "2017-01",
-     "versoes": 11,
+     "versoes": 12,
      "ruas": [
       "ALUIZIO",
       "CALIL JOSE DOMINGOS",
@@ -14731,7 +14731,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-ELIAS-V.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [],
      "quadras": [],
      "atualizada": "",
@@ -14932,7 +14932,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SAO-RAFAEL-V.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [
       "BANDEIRAS",
       "BRILHANTE",
@@ -15544,7 +15544,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/SOBRINHO-2a-SECCAO-VILA-FL02.pdf",
      "upload": "2017-01",
-     "versoes": 9,
+     "versoes": 10,
      "ruas": [
       "AEROCLUBRUA BARAO LADARIO",
       "ARAGUAIANA",
