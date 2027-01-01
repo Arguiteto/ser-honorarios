@@ -1,12 +1,12 @@
 {
- "geradoEm": "2026-12-31T17:31Z",
+ "geradoEm": "2027-01-01T17:35Z",
  "fonte": "Mapoteca SEMADES/SEMADUR — Prefeitura de Campo Grande (mídias públicas do portal)",
  "totais": {
   "loteamentos": 559,
   "folhas": 594,
-  "duplicatasDescartadas": 1166,
-  "folhasLidas": 588,
-  "folhasPendentes": 6
+  "duplicatasDescartadas": 1172,
+  "folhasLidas": 590,
+  "folhasPendentes": 4
  },
  "loteamentos": {
   "143JARDIMCOLORADO": {
@@ -2980,7 +2980,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/CARVALHO-VILA-2.pdf",
      "upload": "2017-01",
-     "versoes": 7,
+     "versoes": 8,
      "ruas": [
       "1 JULHO",
       "BANDEIRAS",
@@ -5690,7 +5690,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/ESTRELA-DALVA-II-JARDIM-1.pdf",
      "upload": "2017-01",
-     "versoes": 3,
+     "versoes": 4,
      "ruas": [
       "ARACRUZ",
       "BRINCO PRINCESA",
@@ -9168,7 +9168,7 @@
      "de": null,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/MARIO-DE-ANDRADE-LOT.pdf",
      "upload": "2017-01",
-     "versoes": 1,
+     "versoes": 2,
      "ruas": [
       "ABIAS BATISTA FILHO",
       "ALFREDO ELLIS",
@@ -12667,7 +12667,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2020/12/PARAV%C3%81-LOTEAMENTO-FOLHA-02.pdf",
      "upload": "2020-12",
      "versoes": 2,
-     "erro": "Reached maximum number of tokens per stream."
+     "erro": "<urlopen error timed out>"
     }
    ]
   },
@@ -13172,7 +13172,7 @@
      "de": 2,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/PORTINHO-FREDERICO-PACHE-Folha1-2-3.pdf",
      "upload": "2017-01",
-     "versoes": 8,
+     "versoes": 10,
      "ruas": [
       "ANDRELANDIA",
       "ANTONIO LISBOA",
@@ -13213,7 +13213,7 @@
      "de": 2,
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2019/06/PORTINHO-FREDERICO-PACHE-Folha2-2.pdf",
      "upload": "2019-06",
-     "versoes": 3,
+     "versoes": 4,
      "ruas": [
       "ANDRELANDIA",
       "BOLIVAR",
@@ -16271,7 +16271,7 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TERRAS-ALPHA-CAMPO-GRANDE-2.pdf",
      "upload": "2017-01",
      "versoes": 6,
-     "erro": "<urlopen error timed out>"
+     "erro": "Reached maximum number of tokens per stream."
     }
    ]
   },
@@ -16524,7 +16524,33 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2017/01/TIJUCA-II-JD.pdf",
      "upload": "2017-01",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "A C A N T I N S",
+      "A R U A",
+      "A T A",
+      "ACORES",
+      "AVILANDIA",
+      "D I M",
+      "D I N A M A",
+      "DINAMICA",
+      "DRURYS",
+      "FATIMA",
+      "GUNTER HANS",
+      "ISRAEL",
+      "ITAPORA",
+      "O M A I N",
+      "O R O S",
+      "PORTO",
+      "R U A",
+      "RUA SERRA",
+      "SIRIA",
+      "TURQUIA"
+     ],
+     "quadras": [
+      "S"
+     ],
+     "atualizada": "",
+     "temTexto": true
     },
     {
      "folha": 2,
@@ -17164,7 +17190,95 @@
      "url": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/24/2026/11/VERANEIO-JD-FOLHA-05-AO-07.pdf",
      "upload": "2026-11",
      "versoes": 2,
-     "erro": "<urlopen error timed out>"
+     "ruas": [
+      "23 JUNHO",
+      "25 AGOSTO",
+      "48 05",
+      "ACROPOLE",
+      "ADELAIDE L BRITO",
+      "ALEXANDRE HERCULANO",
+      "ANTONIETA",
+      "ASTRONAUTAS",
+      "ATAULFO PAIVA",
+      "BAIA GOLFINHOS",
+      "BAIA SANCHO",
+      "BARRA COQUEIRO",
+      "BARRA CUNHAU",
+      "BRAVA ALMADA",
+      "CANDIDO PORTINARI",
+      "CANOA QUEBRADA",
+      "CARPAS",
+      "CASTELHANOS",
+      "CASTELNUOVO",
+      "CHAC",
+      "COM AUGUSTO M CABRAL",
+      "COMENDADOR JOAQUIM L FRANCO",
+      "CORINTO",
+      "COSTA SAUIPE",
+      "CRUZ MALTA",
+      "DESEM LEAO NETO CARMO",
+      "DI CAVALCANTI",
+      "DIAS LEME",
+      "DOIS CORREGOS",
+      "DUERE",
+      "EDISON PIRES ALMEIDA",
+      "FERNANDO",
+      "FERNANDO ABDULAHAD HILDEBRAND",
+      "GALES",
+      "GUARDA EMBAU",
+      "H D OESTE",
+      "HERCULANDIA",
+      "HORIZONTINA",
+      "IDE ABDUL AHAD",
+      "ILHA CAMPECHE",
+      "ILHA MEL",
+      "JERICOACOARA",
+      "JESUANIA",
+      "KID JOFRE",
+      "LAGOA PARAISO",
+      "LAVINIA",
+      "LISE ROSE",
+      "LISE ROSERUA CRUZ MALTA",
+      "MARCIAL",
+      "MARCONI",
+      "MARESIAS",
+      "MARIA DIMITROV",
+      "MAYSA MATARAZZO",
+      "MIRADOR",
+      "MORERE",
+      "MOSSORO",
+      "OSVALDO CACAO",
+      "PENINSULA MARAU",
+      "PINDORAMA",
+      "PONTAL ATALAIA",
+      "PORTO GALINHAS",
+      "PRAIA CALHETAS",
+      "PRAIA CEDRO",
+      "PRAIA DUNAS",
+      "PRAIA ENCANTO",
+      "PRAIA FRANCES",
+      "PRAIA ITAUNAS",
+      "PRAIA REFUGIO",
+      "PRAIA RIACHO DOCE",
+      "PRAIA ROSA",
+      "PROCURADOR NEI JUARES RIBAS",
+      "RINCAO",
+      "RIO COMPRIDO",
+      "RIO DOCE",
+      "RITA PENELO",
+      "ROSA C LIMA",
+      "TAMARA",
+      "UNIAO VITORIA",
+      "VENEZA",
+      "WAGNER JORGE BORTOTTO GARCIA"
+     ],
+     "quadras": [
+      "44",
+      "51",
+      "63"
+     ],
+     "atualizada": "",
+     "temTexto": true
     }
    ]
   },
